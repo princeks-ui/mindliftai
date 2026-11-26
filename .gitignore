@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backups and logs
+backups/
+*.log
+
+# Test coverage and archives
+.coverage
+*.coverage
+*.zip
+
+# Temporary backup source files
+emotion_results_backup_*/
+
+# Local utility scripts - review before publishing
+check_account.py
+check_test_db.py
+reset_password.py
+verify_test_db.py
